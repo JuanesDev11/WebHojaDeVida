@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Juan Esteban Clavijo — Dev</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Barlow:ital,wght@0,300;0,400;0,500;1,300&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <span class="nav-logo">JEC<span class="dot">_</span></span>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Inicio</a></li>
+      <li><a href="sobre-mi.html">Sobre mí</a></li>
+      <li><a href="habilidades.html">Habilidades</a></li>
+      <li><a href="experiencia.html">Experiencia</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+    <a href="contacto.html" class="nav-cta">Contactar</a>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-bg-text" id="bgText">SWE</div>
+    <div class="hero-content">
+      <div class="hero-tag"><span class="tag-dot"></span> <span id="statusText">SISTEMA_ACTIVO</span></div>
+      <h1 class="hero-name">
+        Juan Esteban<br />
+        <em>Clavijo Celemín</em>
+      </h1>
+      <p class="hero-role">Ingeniería de Software · <span style="font-family:var(--mono)">4to semestre</span></p>
+      <p class="hero-desc" id="heroDesc">Estudiante universitario con interés por el desarrollo de software, los retos lógicos y la creación de soluciones creativas.</p>
+      <div class="hero-actions">
+        <a href="sobre-mi.html" class="btn-primary">Ver perfil</a>
+        <a href="https://github.com/JuanesDev11" target="_blank" class="btn-ghost">GitHub ↗</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="avatar-ring">
+        <div class="avatar-inner">
+          <span class="avatar-initials">JE</span>
+        </div>
+      </div>
+      <div class="floating-badge badge-1">Python</div>
+      <div class="floating-badge badge-2">React</div>
+      <div class="floating-badge badge-3">.NET 8</div>
+      <div class="floating-badge badge-4">PostgreSQL</div>
+    </div>
+  </section>
+
+  <section class="stats-strip">
+    <div class="stat">
+      <span class="stat-num" data-target="4">0</span>
+      <span class="stat-label">Semestre</span>
+    </div>
+    <div class="stat">
+      <span class="stat-num" data-target="2">0</span>
+      <span class="stat-label">Meses exp.</span>
+    </div>
+    <div class="stat">
+      <span class="stat-num" data-target="8">0</span>
+      <span class="stat-label">Tecnologías</span>
+    </div>
+    <div class="stat">
+      <span class="stat-num" data-suffix="">B2</span>
+      <span class="stat-label">Inglés</span>
+    </div>
+  </section>
+
+  <section class="preview-section">
+    <div class="preview-card" onclick="location.href='habilidades.html'">
+      <div class="preview-icon">TECH_STACK</div>
+      <h3>Habilidades técnicas</h3>
+      <p>Python, React, Tailwind, .NET 8, PostgreSQL, SQL Server, Java, REST APIs y más.</p>
+      <span class="card-link">Ver todas →</span>
+    </div>
+    <div class="preview-card" onclick="location.href='experiencia.html'">
+      <div class="preview-icon">EXP_LAB</div>
+      <h3>Experiencia</h3>
+      <p>Analista Junior de Calidad en Atento — aplicando criterio técnico en entornos reales.</p>
+      <span class="card-link">Ver detalle →</span>
+    </div>
+    <div class="preview-card" onclick="location.href='sobre-mi.html'">
+      <div class="preview-icon">PERFIL</div>
+      <h3>Sobre mí</h3>
+      <p>Quién soy, qué me mueve y cómo pienso cuando enfrento problemas de ingeniería.</p>
+      <span class="card-link">Conocerme →</span>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <span class="footer-logo">JEC<span class="dot">_</span></span>
+    <p class="footer-text">Juan Esteban Clavijo · Bogotá, Colombia · <a href="mailto:juansclace03@gmail.com">juansclace03@gmail.com</a></p>
+    <p class="footer-copy" id="footerCopy">SYS_VER 2025.1 · BUILD_OK</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

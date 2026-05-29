@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto — Juan Esteban Clavijo</title>
+
+
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Barlow:ital,wght@0,300;0,400;0,500;1,300&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <span class="nav-logo">JEC<span class="dot">_</span></span>
+    <ul class="nav-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="sobre-mi.html">Sobre mí</a></li>
+      <li><a href="habilidades.html">Habilidades</a></li>
+      <li><a href="experiencia.html">Experiencia</a></li>
+      <li><a href="contacto.html" class="active">Contacto</a></li>
+    </ul>
+    <a href="contacto.html" class="nav-cta">Contáctame</a>
+  </nav>
+
+  <div class="page-hero">
+    <span class="page-tag">// contacto</span>
+    <h1 class="page-title">¿Hablamos?<br /><span>Estoy disponible</span></h1>
+    <p class="page-desc">Si tienes una oportunidad, proyecto o simplemente quieres conectar, escríbeme.</p>
+  </div>
+
+  <div class="page-body">
+    <div class="contact-grid">
+
+      <div class="contact-info">
+        <h2>Mis canales</h2>
+        <p>
+          Puedes contactarme directamente por correo o revisar mi trabajo en GitHub.
+          Estoy abierto a prácticas, proyectos colaborativos y cualquier oportunidad de aprendizaje.
+        </p>
+
+        <div class="contact-links">
+          <a href="mailto:juanesclace03@gmail.com" class="contact-link">
+            <div class="contact-link-icon">✉️</div>
+            <div class="contact-link-text">
+              <span class="contact-link-label">Correo</span>
+              <span class="contact-link-value">juanesclace03@gmail.com</span>
+            </div>
+          </a>
+
+          <a href="https://github.com/JuanesDev11" target="_blank" class="contact-link">
+            <div class="contact-link-icon">🐙</div>
+            <div class="contact-link-text">
+              <span class="contact-link-label">GitHub</span>
+              <span class="contact-link-value">github.com/JuanesDev</span>
+            </div>
+          </a>
+
+          <div class="contact-link" style="cursor:default;">
+            <div class="contact-link-icon">📍</div>
+            <div class="contact-link-text">
+              <span class="contact-link-label">Ubicación</span>
+              <span class="contact-link-value">Bogotá, D.C. — Colombia</span>
+            </div>
+          </div>
+
+          <div class="contact-link" style="cursor:default;">
+            <div class="contact-link-icon">🗣️</div>
+            <div class="contact-link-text">
+              <span class="contact-link-label">Idiomas</span>
+              <span class="contact-link-value">Español (nativo) · Inglés B2</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- FORMULARIO -->
+      <div class="contact-form-wrap">
+        <h3>Envíame un mensaje</h3>
+
+        <div class="form-group">
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Tu nombre completo" />
+        </div>
+
+        <div class="form-group">
+          <label for="correo">Correo electrónico</label>
+          <input type="email" id="correo" name="correo" placeholder="tu@correo.com" />
+        </div>
+
+        <div class="form-group">
+          <label for="asunto">Asunto</label>
+          <input type="text" id="asunto" name="asunto" placeholder="¿De qué se trata?" />
+        </div>
+
+        <div class="form-group">
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" placeholder="Escribe aquí tu mensaje..."></textarea>
+        </div>
+
+        <button class="form-submit" onclick="handleSubmit()">Enviar mensaje →</button>
+
+        <p id="form-status" style="margin-top:1rem; font-family:var(--mono); font-size:0.8rem; color:var(--accent3); display:none;">
+          ✓ Mensaje enviado correctamente.
+        </p>
+      </div>
+
+    </div>
+  </div>
+
+  <footer class="footer">
+    <span class="footer-logo">JEC<span class="dot">_</span></span>
+    <p class="footer-text">Juan Esteban Clavijo · Bogotá, Colombia · <a href="mailto:juanesclace03@gmail.com">juanesclace03@gmail.com</a></p>
+    <p class="footer-copy" id="footerCopy">SYS_VER 2025.1 · BUILD_OK</p>
+  </footer>
+
+  <script>
+    function handleSubmit() {
+      const nombre = document.getElementById('nombre').value;
+      const correo = document.getElementById('correo').value;
+      const mensaje = document.getElementById('mensaje').value;
+
+      if (!nombre || !correo || !mensaje) {
+        alert('Por favor completa los campos obligatorios.');
+        return;
+      }
+
+      const status = document.getElementById('form-status');
+      status.style.display = 'block';
+      setTimeout(() => { status.style.display = 'none'; }, 4000);
+
+      document.getElementById('nombre').value = '';
+      document.getElementById('correo').value = '';
+      document.getElementById('asunto').value = '';
+      document.getElementById('mensaje').value = '';
+    }
+  </script>
+
+  <script src="main.js"></script>
+</body>
+</html>
